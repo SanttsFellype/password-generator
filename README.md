@@ -11,7 +11,7 @@ Você pode escolher quantas senhas quer e o tamanho de cada uma.
 
 ## Como usar
 
-1. Clone este repositório ou baixe o arquivo `password_generator.py`.
+1. Clone este repositório ou baixe o arquivo `gerador de senha.py`.
 2. Abra o terminal e navegue até a pasta do projeto.
 3. Execute o script:
 
